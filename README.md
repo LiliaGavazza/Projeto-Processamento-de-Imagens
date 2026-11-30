@@ -1,5 +1,5 @@
 
-# Além da Porosidade: Caracterização da Conectividade de Rochas Digitais
+# Influência de Métodos de Filtragem e Segmentação na Caracterização da Porosidade e Conectividade em Rochas Digitais
 
 Este repositório reúne os códigos e as análises desenvolvidos no projeto **"Além da Porosidade: Influência de Métodos de Segmentação na Caracterização da Conectividade de Rochas Digitais"**, dedicado à investigação de como diferentes estratégias de filtragem e segmentação influenciam a caracterização morfológica e topológica de meios porosos em imagens tridimensionais de microtomografia de raios X (µCT).
 
